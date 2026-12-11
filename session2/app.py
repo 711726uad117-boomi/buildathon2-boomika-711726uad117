@@ -18,3 +18,5 @@ def about():
 @app.route("/hello/<name>")
 def hello(name):
     return f"<h1>Hello, {name}! 👋</h1><a href='/'>Home</a>"
+
+
